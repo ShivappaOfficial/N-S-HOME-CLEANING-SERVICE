@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ns-home-cleaning-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-04",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ns-home-cleaning-db",
+      "database_id": "b2cd9bd6-459a-40a0-ad13-09ef509d5f72"
+    }
+  ]
+}
